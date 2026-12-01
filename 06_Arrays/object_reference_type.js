@@ -56,3 +56,208 @@
 // console.log(s2);
 
 // topicNumber5:-
+// // 1.
+// let s1={
+//     name:"Abhishek",
+//     marks:91
+// };
+// let s2=Object.assign({},s1);
+// s2.marks=89;
+// console.log(s1.marks);
+
+// // 2.
+// let s1={
+//     name:"Abhishek",
+//     marks:91
+// };
+// let s2={...s1};
+// s2.marks=89;
+// console.log(s1.marks);
+
+// // 3.
+// let arr1 = [10, 20, 30];
+// let arr2=arr1.slice();
+// arr2[2]=25;
+// console.log(arr1[2]);
+
+// // 4.
+// let arr1 = [10, 20, 30];
+// let arr2=[...arr1];
+// arr2[2]=25;
+// console.log(arr1[2]);
+
+// 5.
+// 10
+// 20
+
+// 6.
+// [1,2,3]
+// [1,2,3,4]
+
+// 7.
+//the assignment oprator when used it just copies the reference but the actual object is the same for both the object whereas
+// the spread and object.assign() is used to make shallow copy nd it also copies and creates the independent object.  
+
+// Topic No. 6
+// // 1.
+// let student={
+//     name:"Abhishek",
+//     age:21,
+//     city:"Purnea"
+// };
+// let JSONstr=JSON.stringify(student)
+// console.log(JSONstr);
+
+// // 2.
+// let objectstr=JSON.parse(JSONstr);
+// console.log(objectstr)
+
+// // 3.
+// let person={
+//     name:"Abhishek",
+//     age:21,
+//     city:"Purnea"
+// };
+// let JSONstr=JSON.stringify(person);
+// console.log(JSONstr);
+// let objectstr=JSON.parse(JSONstr);
+// console.log(objectstr);
+// objectstr.city="Ahmedabad";
+// console.log(person);
+// console.log(objectstr);
+
+// // 4.
+// let person=`{
+//     "name": "Abhishek",
+//     "marks": 89
+// }`;
+// let ObjectStr=JSON.parse(person);
+// console.log(ObjectStr);
+// ObjectStr.marks=98;
+// console.log(ObjectStr)
+
+// 5.
+// student={name:"sneha",marks:91};
+
+// 6.
+// "Ravi"
+
+// 7.
+// js object is udes in actual code whereas the json isn used to transfer data and it cant contain functions because its used
+// to share and store data.
+
+// Topic number-7
+// // 1.
+// let student1={
+//     name:"Abhishek",
+//     address:{
+//         city:"Gandhinagar",
+//         pin:382721
+//     }
+// };
+// let student2=Object.assign({},student1);
+// student2.address.city="Purnea";
+// console.log(student1.address.city);
+
+// // 2.
+// let student1={
+//     name:"Abhishek",
+//     address:{
+//         city:"Gandhinagar",
+//         pin:382721
+//     }
+// };
+// let student2=JSON.parse(JSON.stringify(student1));
+// student2.address.city="Purnea";
+// console.log(student1.address.city);
+
+// // 3.
+// let student1={
+//     name:"Abhishek",
+//     marks:[10,20,30,40]
+// };
+// let student2=Object.assign({},student1);
+// student2.marks.push(50);
+// console.log(student1.marks);
+
+// // 4.
+// let student1={
+//     name:"Abhishek",
+//     address:{
+//         city:"Gandhinagar",
+//         pin:382721
+//     }
+// };
+// let student2=Object.assign({},student1);
+// student2.address.city="Purnea";
+// console.log(student1.address.city);
+
+// let student3=JSON.parse(JSON.stringify(student1));
+// student3.address.city="Ahmedabad";
+// console.log(student3.address.city);
+// console.log(student1.address.city);
+
+// 5.
+// Ahmedabad
+
+// 6.
+// surat 
+
+// 7.
+// shallow copy copies the object to the uppermost level only other than this they still share the reference with the original Array. 
+// whereas the deep copies creates the entirely independent object which when edited it does not affect the original.
+
+// // Topic number 8:-
+
+// //1.
+// let student1={
+//     name:"Abhishek",
+//     address:{
+//         city:"Gandhinagar",
+//         pin:382721
+//     }
+// };
+// for(let key in student1.address){
+//     console.log(`${key}: ${student1.address[key]}`);
+// };
+
+// // 2.
+
+// let students=[
+//     {name: "Abhishek", marks: 89},
+//     {name: "Abhijeet", marks: 98},
+//     {name: "Abhinash", marks: 91}
+// ];
+// for(let student of students){
+//     console.log(`(Name: ${student.name})  (marks: ${student.marks})`);
+// };
+
+// // 3.
+// let students=[
+//     {name: "Abhishek", marks: 89},
+//     {name: "Abhijeet", marks: 98},
+//     {name: "Abhinash", marks: 91}
+// ];
+// students.push({name: "Junglee" , marks: 75});
+// students[0].marks=100;
+// console.log(students);
+
+// // 4.
+// let batch={
+//     batchName: "The Ajarians",
+//     student: {
+//         name: "Abhishek"
+//     }
+// };
+// console.log(batch.student.name);
+
+// 5.
+// pune 
+// Mumbai
+
+// 6.
+// Ananya  
+
+// 7.
+// Nested object means object inside an object.
+// the array of objects cn be usful in real life like maintaining student data of a batch.
