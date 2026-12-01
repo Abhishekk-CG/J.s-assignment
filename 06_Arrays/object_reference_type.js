@@ -261,3 +261,80 @@
 // 7.
 // Nested object means object inside an object.
 // the array of objects cn be usful in real life like maintaining student data of a batch.
+
+// New Assignment:-
+
+// // 1.
+// let libraray={
+//     name: "The ideal library",
+//     book:[
+//         {name: "The life of mahatma", author: "Louis Fischer"},
+//         {name: "Why i am an athiest", author: "Bhagat Singh"},
+//         {name: "A gift to monotheism", author: "Dr. Rajaram mohan roy"}
+//     ]
+// };
+// console.log(libraray.book[1].author);
+
+// // 2.
+// var store = {
+//     name: "Tech World",
+//     customers: [
+//         { name: "Ravi", city: "Delhi" },
+//         { name: "Sneha", city: "Jaipur" },
+//         { name: "Harsh", city: "Mumbai" }
+//     ]
+// };
+// console.log(store.customers[1].city);
+
+// // 3.
+// var shop = {
+//     shopName: "Gadget Hub",
+//     items: [
+//         { name: "Mouse", price: 800 },
+//         { name: "Keyboard", price: 1500 },
+//         { name: "Monitor", price: 12000 }
+//     ]
+// };
+// shop.items[1].price=1550;
+// console.log(shop.items)
+
+// // 4.
+// // output:- B1 and 28 
+
+// // 5.
+// // 135 
+
+// // 6.
+// var products = [
+//     { name: "Headphones", price: 2500 },
+//     { name: "Smartwatch", price: 8000 },
+//     { name: "Speaker", price: 3500 },
+//     { name: "Camera", price: 22000 },
+//     { name: "Powerbank", price: 1500 }
+// ];
+// let arr=[];
+// for(let i=0; i<products.length; i++){
+//     if(products[i].price<20000){
+//         arr.push(products[i]);
+//     }
+// }
+// arr.sort((a,b) => a.price-b.price);
+// console.log(arr)
+
+// // 7.
+// var movies = [
+//     { title: "Avatar", rating: 7.8 },
+//     { title: "Endgame", rating: 8.4 },
+//     { title: "Joker", rating: 8.4 },
+//     { title: "Tenet", rating: 7.4 },
+//     { title: "Dune", rating: 8.0 }
+// ];
+// movies.sort((a,b) =>b.rating-a.rating);
+// console.log(movies);
+// let arr1=[];
+// for(let i=0; i<movies.length; i++){
+//     if(movies[i].rating>8.0){
+//         arr1.push(movies[i].title)
+//     };
+// };
+// console.log(arr1);
